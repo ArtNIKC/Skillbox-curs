@@ -1,0 +1,57 @@
+.about {
+    margin-bottom: 80px;
+}
+
+.about__left {
+    padding-top: 22px;
+}
+
+.about__right {
+    margin-bottom: 20px;
+    padding-left: 15px;
+}
+
+.about__title {
+    max-width: 380px;
+}
+
+.about__descr {
+    padding-top: 17px;
+    max-width: 585px;
+}
+
+.about__item {
+    padding-left: 123px;
+    min-height: 83px;
+    display: flex;
+    align-items: start;
+}
+
+.about__item-eye {
+    background-image: url(../../img/eye.svg);
+    background-position: 16px 3px;
+    background-repeat: no-repeat;
+    background-size: 80px 80px;
+}
+
+.about__item-eyec {
+    background-image: url(../../img/fingers.svg);
+    background-position: 16px 3px;
+    background-repeat: no-repeat;
+    background-size: 80px 80px;
+}
+
+.about__item-fingers {
+    background-image: url(../../img/eye-circle.svg);
+    background-position: 15px 3px;
+    background-repeat: no-repeat;
+    background-size: 80px 80px;
+}
+
+.about__desc {
+    padding-top: 15px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 19px;
+    color: var(--grey);
+}

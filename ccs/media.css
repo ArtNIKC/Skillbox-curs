@@ -1,0 +1,397 @@
+@media (max-width:992px) {
+    .container {
+        padding: 0 39px;
+    }
+
+    /* header */
+    .header {
+        padding: 28px 0 25px;
+    }
+
+    .header__content {
+        padding: 0;
+    }
+
+    .header__logo {
+        padding-top: 2px;
+        padding-left: 15px;
+    }
+
+    .nav__list {
+        padding-right: 15px;
+        padding-bottom: 4px;
+    }
+
+    /* hero */
+    .hero {
+        margin: 0;
+        padding-bottom: 134px;
+    }
+
+    .hero__title {
+        margin-bottom: 16px;
+        font-size: 50px;
+        line-height: 50px;
+    }
+
+    .hero__descr {
+        max-width: 322px;
+    }
+
+    .hero-img {
+        padding-top: 103px;
+    }
+
+    /* about */
+    .about {
+        margin-bottom: 75px;
+        padding-top: 80px;
+    }
+
+    .about__left {
+        padding-top: 24px;
+    }
+
+    .about__title {
+        font-size: 40px;
+        line-height: 40px;
+    }
+
+    .about__item {
+        padding-top: 80px;
+        padding-left: 16px;
+    }
+
+    /* teachers */
+    .teachers {
+        padding-bottom: 26px;
+    }
+
+    .teachers__content:nth-child(-n+2) {
+        margin-bottom: 11px;
+    }
+
+    /* courses */
+    .courses__course1 {
+        background-image: url(../img/courses/1-768.jpg);
+    }
+
+    .courses__course2 {
+        background-image: url(../img/courses/2-768.jpg);
+    }
+
+    .courses__course3 {
+        background-image: url(../img/courses/3-768.jpg);
+    }
+
+    .courses__course4 {
+        background-image: url(../img/courses/4-768.jpg);
+    }
+
+    .course__icon-time {
+        top: 10px;
+        right: 10px;
+    }
+
+    .course__top {
+        margin-bottom: 30px;
+    }
+
+    .courses__btn {
+        padding: 20px 55px;
+    }
+}
+
+@media (max-width:768px) {
+
+    /* header */
+    .header__content {
+        flex-basis: auto;
+        gap: 15px;
+        justify-content: center;
+    }
+
+
+    /* teachers */
+    .teachers {
+        padding-bottom: 38px;
+    }
+
+    .teachers__item img {
+        margin-bottom: 26px;
+    }
+
+    /* courses */
+    .courses__icon-time {
+        top: 10px;
+        right: 10px;
+    }
+
+    .courses__top {
+        margin-bottom: 30px;
+    }
+
+}
+
+@media (max-width:767px) {
+
+    /* hero */
+    .hero-img {
+        display: none;
+    }
+}
+
+@media (max-width:576px) {
+    .container {
+        padding: 0 33px;
+    }
+
+    /* header */
+    .header {
+        padding: 28px 0 29px;
+    }
+
+    .header__logo {
+        margin: 0;
+        margin-bottom: 10px;
+        padding: 2px;
+    }
+
+    .nav__list {
+        padding: 0;
+        overflow-x: scroll;
+        overflow-y: hidden;
+        flex-wrap: nowrap;
+    }
+
+    .element::-webkit-scrollbar {
+        width: 0;
+    }
+
+    .nav {
+        padding: 0 15px;
+        overflow: hidden;
+    }
+
+
+    /* hero */
+    .hero {
+        padding: 0;
+        padding-bottom: 135px;
+    }
+
+    .hero__container {
+        justify-content: start;
+    }
+
+    .hero__content {
+        padding-top: 78px;
+    }
+
+    .hero__btn {
+        padding: 24px 75.5px;
+    }
+
+    .hero-img {
+        display: none;
+    }
+
+    /* about */
+    .about {
+        margin-bottom: 55px;
+        padding-top: 56px;
+    }
+
+    .about__right {
+        padding-top: 24px;
+    }
+
+    /* teachers */
+    .teachers {
+        padding-bottom: 50px;
+    }
+
+    .teachers__content:nth-child(-n+2) {
+        margin-bottom: 11px;
+    }
+
+    /* courses */
+
+    .courses__course1 {
+        background-image: url(../img/courses/1-576.jpg);
+    }
+
+    .courses__course2 {
+        background-image: url(../img/courses/2-576.jpg);
+    }
+
+    .courses__course3 {
+        background-image: url(../img/courses/3-576.jpg);
+    }
+
+    .courses__course4 {
+        background-image: url(../img/courses/4-576.jpg);
+    }
+
+    .courses__icon-time {
+        top: 10px;
+        right: 10px;
+    }
+
+    .courses__col {
+        min-height: 653px;
+    }
+
+    .courses__col:not(-n+2) {
+        margin-bottom: 30px;
+    }
+
+    .courses__top {
+        margin-bottom: 0;
+        min-width: 188px;
+    }
+
+    .courses__subtitle {
+        margin-bottom: 10px;
+        line-height: 23.4px;
+    }
+
+    .courses__btn {
+        padding: 20px 48px;
+    }
+}
+
+
+@media (min-width:320px) and (max-width:575px) {
+    .container {
+        padding: 0 15px;
+    }
+
+
+    /* header */
+    .header {
+        padding: 23px 0 25px;
+    }
+
+    .header__logo {
+        margin-bottom: 5px;
+    }
+
+
+    /* hero */
+    .hero {
+        padding-bottom: 50px;
+    }
+
+    .hero__content {
+        padding-top: 50px;
+    }
+
+    .hero__title {
+        margin-bottom: 3px;
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    .hero__descr {
+        margin-bottom: 45px;
+        max-width: 100%;
+        font-size: 16px;
+        line-height: 21px;
+    }
+
+    .hero__btn {
+        padding: 20.5px 53.5px;
+        font-size: 16px;
+        line-height: 19px;
+    }
+
+    /* about */
+    .about {
+        margin-bottom: 49px;
+        padding-top: 26px;
+    }
+
+    .about__left {
+        display: none;
+    }
+
+    .about__title {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .about__descr {
+        padding-top: 3px;
+    }
+
+    .about__item {
+        padding-top: 0;
+        padding-left: 125px;
+    }
+
+    .about__item:not(:last-child) {
+        margin-bottom: 27px;
+    }
+
+    .about__desc {
+        padding-top: 4px;
+    }
+
+    /* teachers */
+    .teachers {
+        padding-bottom: 48px;
+    }
+
+    .teachers__title {
+        margin-bottom: 27px;
+        padding-top: 48px;
+        font-size: 20px;
+        line-height: 20px;
+    }
+
+    .teachers__content:nth-child(-n+2) {
+        margin-bottom: 0;
+    }
+
+    .teachers__content:nth-last-child(n+2) {
+        margin-bottom: 22px;
+    }
+
+
+    /* courses */
+    .courses {
+        margin-bottom: 50px;
+        padding-top: 46px;
+    }
+
+    .courses__title {
+        margin-bottom: 27px;
+        font-size: 20px;
+        line-height: 20px;
+    }
+
+    .courses__col:not(:last-child) {
+        margin-bottom: 30px;
+    }
+
+    .courses__course1 {
+        background-image: url(../img/courses/1-320.jpg);
+    }
+
+    .courses__course2 {
+        background-image: url(../img/courses/2-320.jpg);
+    }
+
+    .courses__course3 {
+        background-image: url(../img/courses/3-320.jpg);
+    }
+
+    .courses__course4 {
+        background-image: url(../img/courses/4-320.jpg);
+    }
+
+    .courses__btn {
+        padding: 20.5px 56px;
+    }
+}

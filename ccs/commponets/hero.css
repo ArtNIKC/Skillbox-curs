@@ -1,0 +1,50 @@
+.hero {
+    margin-bottom: 80px;
+    padding-bottom: 8px;
+    padding-top: 14px;
+    background: radial-gradient(44.07% 44.07% at 67.78% 55.93%, #555681 0%, #212133 100%);
+}
+
+
+.hero__content {
+    padding-top: 117px;
+}
+
+.hero__title {
+    margin-bottom: 27px;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 60px;
+    color: var(--white);
+}
+
+.hero__descr {
+    margin-bottom: 62px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: var(--white);
+}
+
+.hero__btn {
+    padding: 24px 76.5px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 21px;
+    background-color: var(--blue);
+    color: var(--white);
+    border-radius: 20px;
+    transition: background-color 0.5s ease-in-out;
+}
+
+.hero__btn:hover {
+    background-color: var(--btn-focus);
+}
+
+.hero__btn:focus {
+    background-color: var(--btn-focus);
+}
+
+.hero__btn:active {
+    background-color: var(--btn-active);
+}

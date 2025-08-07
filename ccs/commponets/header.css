@@ -1,0 +1,45 @@
+.header {
+    padding: 28px 0 27px;
+    background-color: var(--blue);
+}
+
+.header__content {
+    align-items: center;
+}
+
+.header__logo {
+    margin-right: auto;
+}
+
+.nav__list {
+    align-items: center;
+}
+
+.nav__item:not(:last-child) {
+    margin-right: 57px;
+}
+
+.nav__link {
+    color: var(--white);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 21px;
+    border-bottom: 2px solid transparent;
+    transition: border-color .5s ease-in-out;
+}
+
+.nav__link:hover {
+    border-color: var(--white);
+}
+
+.nav__link:focus {
+    outline: 2px solid var(--white);
+    outline-offset: 3px;
+
+}
+
+.nav__link:active {
+    color: var(--courses-color);
+    border-bottom: 2px solid var(--courses-color);
+    outline: none;
+}
